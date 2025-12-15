@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Servicii{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="{% static 'core/css/services.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="services-wrapper">
+    <h1 class="services-title">Serviciile Noastre</h1>
+
+    <div class="service-card">
+        <div class="service-icon">
+            <i class="bi bi-camera-video"></i>
+        </div>
+
+        <div class="service-info">
+            <h2>Instalare Camere Video</h2>
+            <ul>
+                <li>Sisteme CCTV analogice</li>
+                <li>Camere IP</li>
+                <li>Sisteme video 4K</li>
+                <li>Instalare ascunsă / exterioară</li>
+            </ul>
+        </div>
+
+        <div class="service-action">
+            <a href="/contact" class="btn-service">Solicită ofertă</a>
+        </div>
+    </div>
+
+    <div class="service-card">
+        <div class="service-icon">
+            <i class="bi bi-shield-lock"></i>
+        </div>
+
+        <div class="service-info">
+            <h2>Sisteme de Alarmă</h2>
+            <ul>
+                <li>Senzori perimetru</li>
+                <li>Senzori de mișcare</li>
+                <li>Panouri inteligente</li>
+                <li>Configurare notificări</li>
+            </ul>
+        </div>
+
+        <div class="service-action">
+            <a href="/contact" class="btn-service">Solicită ofertă</a>
+        </div>
+    </div>
+
+    <div class="service-card">
+        <div class="service-icon">
+            <i class="bi bi-phone"></i>
+        </div>
+
+        <div class="service-info">
+            <h2>Supraveghere la Distanță</h2>
+            <ul>
+                <li>Configurare aplicații mobile</li>
+                <li>Acces remote 24/7</li>
+                <li>Cloud DVR</li>
+                <li>Notificări în timp real</li>
+            </ul>
+        </div>
+
+        <div class="service-action">
+            <a href="/contact" class="btn-service">Solicită ofertă</a>
+        </div>
+    </div>
+
+    <div class="service-card">
+        <div class="service-icon">
+            <i class="bi bi-tools"></i>
+        </div>
+
+        <div class="service-info">
+            <h2>Mentenanță & Suport</h2>
+            <ul>
+                <li>Verificări periodice</li>
+                <li>Înlocuire componente</li>
+                <li>Service la locație</li>
+                <li>Asistență tehnică</li>
+            </ul>
+        </div>
+
+        <div class="service-action">
+            <a href="/contact" class="btn-service">Solicită ofertă</a>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}

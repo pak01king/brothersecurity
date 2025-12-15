@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Contact{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="{% static 'core/css/contact.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="contact-wrapper">
+
+    <!-- HEADER -->
+    <div class="contact-header">
+        <h1>Contactează Brother Security</h1>
+        <p>Suntem gata să îți oferim soluția potrivită de securitate</p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- INFO -->
+        <div class="contact-info">
+
+            <div class="info-box">
+                <i class="bi bi-telephone"></i>
+                <h3>Telefon</h3>
+                <p>061 153 400</p>
+            </div>
+
+            <div class="info-box">
+                <i class="bi bi-envelope"></i>
+                <h3>Email</h3>
+                <p>videosystems00@gmail.com</p>
+            </div>
+
+            <div class="info-box">
+                <i class="bi bi-geo-alt"></i>
+                <h3>Locație</h3>
+                <p>Chișinău, Republica Moldova</p>
+            </div>
+
+            <div class="info-box">
+                <i class="bi bi-map"></i>
+                <h3>Acoperire</h3>
+                <p>Întreaga Republica Moldova</p>
+            </div>
+
+        </div>
+
+        <!-- FORM -->
+        <div class="contact-form">
+            <h2>Cere o ofertă</h2>
+
+            <form method="post">
+                {% csrf_token %}
+
+                <input type="text" name="name" placeholder="Nume complet" required>
+                <input type="tel" name="phone" placeholder="Număr de telefon" required>
+                <input type="email" name="email" placeholder="Email">
+
+                <select name="service" required>
+                    <option value="">Alege serviciul</option>
+                    <option>Camere video</option>
+                    <option>Sisteme de alarmă</option>
+                    <option>Sisteme incendiu</option>
+                    <option>Mentenanță</option>
+                    <option>Altele</option>
+                </select>
+
+                <textarea name="message" rows="5" placeholder="Descrie locația și cerințele tale"></textarea>
+
+                <button type="submit">Trimite solicitarea</button>
+            </form>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

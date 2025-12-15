@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Acasă{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>Protecție. Încredere. Control.</h1>
+        <p>BrotherSecurity — lider în sisteme de supraveghere video și securitate completă.</p>
+        <a href="{% url 'services' %}" class="cta-btn">Vezi Serviciile</a>
+    </div>
+</section>
+
+<section class="services">
+    <h2>Serviciile Noastre</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <img src="{% static '/img/camera.jpg' %}" alt="Supraveghere video">
+            <h3>Instalare Supraveghere Video</h3>
+            <p>Monitorizează-ți locuința sau afacerea 24/7 cu sisteme moderne Full HD.</p>
+        </div>
+        <div class="service-card">
+            <img src="{% static '/img/anti-theft.jpg' %}" alt="Antifurt">
+            <h3>Sisteme Antifurt</h3>
+            <p>Protejează spațiile comerciale și rezidențiale cu soluții inteligente.</p>
+        </div>
+        <div class="service-card">
+            <img src="{% static '/img/fire.jpg' %}" alt="Antiincendiar">
+            <h3>Detectare și Prevenire Incendii</h3>
+            <p>Sisteme certificate pentru prevenirea incendiilor și alertare rapidă.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <div class="about-text">
+        <h2>Despre BrotherSecurity</h2>
+        <p>
+            Suntem o echipă de profesioniști dedicați siguranței tale. 
+            Cu peste 10 ani experiență în domeniul securității, oferim servicii complete 
+            de instalare, mentenanță și consultanță personalizată pentru fiecare client.
+        </p>
+        <a href="{% url 'about' %}" class="secondary-btn">Află mai multe</a>
+    </div>
+    <div class="about-image">
+        <img src="{% static '/img/SSSTEAM.jpg' %}" alt="Echipa BrotherSecurity">
+    </div>
+</section>
+
+<section class="benefits">
+    <h2>De ce să alegi BrotherSecurity</h2>
+    <ul>
+        <li>Tehnologie de ultimă generație</li>
+        <li>Servicii rapide și profesionale</li>
+        <li>Garanție extinsă pentru echipamente</li>
+        <li>Suport tehnic 24/7</li>
+    </ul>
+</section>
+{% endblock %}

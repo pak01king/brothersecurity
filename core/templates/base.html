@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ro">
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrotherSecurity | {% block title %}{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <header>
+        <nav>
+            <h1><a href="/">BrotherSecurity</a></h1>
+            <ul>
+                <li><a href="{% url 'home' %}">Acasă</a></li>
+                <li><a href="{% url 'services' %}">Servicii</a></li>
+                <li><a href="{% url 'about' %}">Despre noi</a></li>
+                <li><a href="{% url 'contact' %}">Contact</a></li>
+                <li><a href="{% url 'offer' %}" class="cta-btn">Cere ofertă</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+<footer>
+  <div class="footer-container">
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/brothers_securityy/" target="_blank" aria-label="Instagram">
+        <i class="bi bi-instagram"></i>
+      </a>
+      <a href="https://www.tiktok.com/@brothers.security1" target="_blank" aria-label="TikTok">
+        <i class="bi bi-tiktok"></i>
+      </a>
+    </div>
+
+    <p>&copy; {{ now|date:"Y" }} BrotherSecurity — Toate drepturile rezervate.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* WRAPPER GENERAL */
+.services-wrapper {
+    padding: 60px 40px;
+    background: #0b0d10;
+    min-height: 100vh;
+    color: #e5e7eb;
+}
+
+.services-wrapper .services-title {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 50px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* SERVICE CARD */
+.services-wrapper .service-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: #14171c;
+    border: 1px solid #1f242e;
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 30px;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.45);
+}
+
+.services-wrapper .service-card:hover {
+    transform: translateY(-6px);
+    border-color: #3a7bff;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.6);
+}
+
+/* ICON */
+.services-wrapper .service-icon {
+    min-width: 90px;
+    min-height: 90px;
+    border-radius: 50%;
+    background: #1c212a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.services-wrapper .service-icon i {
+    font-size: 40px;
+    color: #3a7bff;
+}
+
+/* TEXT AREA */
+.services-wrapper .service-info {
+    flex-grow: 1;
+}
+
+.services-wrapper .service-info h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.services-wrapper .service-info ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.services-wrapper .service-info ul li {
+    margin-bottom: 6px;
+    color: #c7cbd1;
+}
+
+/* CTA BUTTON */
+.services-wrapper .service-action {
+    display: flex;
+    align-items: center;
+}
+
+.services-wrapper .btn-service {
+    padding: 12px 22px;
+    background: #3a7bff;
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.services-wrapper .btn-service:hover {
+    background: #2966d6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .services-wrapper .service-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .services-wrapper .service-icon {
+        margin-bottom: 20px;
+    }
+
+    .services-wrapper .service-action {
+        margin-top: 15px;
+        justify-content: center;
+    }
+}

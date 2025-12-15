@@ -1,0 +1,220 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #0b0b0b;
+    color: #e0e0e0;
+}
+
+header {
+    background: rgba(15, 15, 15, 0.9);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+header ul li a:hover {
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    height: 90vh;
+    background: url("/static/img/security.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #d4af37;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.cta-btn {
+    padding: 12px 30px;
+    background-color: #d4af37;
+    color: #0b0b0b;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* SERVICES */
+.services {
+    text-align: center;
+    padding: 80px 0;
+    background-color: #111;
+}
+
+.services h2 {
+    color: #d4af37;
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.services-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 20px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(255,255,255,0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255,255,255,0.1);
+}
+
+.service-card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 80px;
+    background: #0f0f0f;
+    gap: 40px;
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+.secondary-btn {
+    background: transparent;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    background-color: #d4af37;
+    color: #000;
+}
+
+.about-image img {
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(255,255,255,0.05);
+}
+
+/* BENEFITS */
+.benefits {
+    text-align: center;
+    padding: 70px 0;
+    background-color: #111;
+}
+
+.benefits h2 {
+    color: #d4af37;
+    margin-bottom: 30px;
+}
+
+.benefits ul {
+    list-style: none;
+    padding: 0;
+}
+
+.benefits li {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+
+footer {
+  background-color: #0b0d10;
+  color: #cfd3da;
+  padding: 25px 20px;
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid #1a1f29;
+  margin-top: 40px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-socials {
+  margin-bottom: 15px;
+}
+
+.footer-socials a {
+  color: #3a7bff;
+  margin: 0 12px;
+  font-size: 24px;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: #68a0ff;
+}
+
+/* Responsive footer text */
+@media (max-width: 600px) {
+  footer {
+    font-size: 13px;
+    padding: 20px 10px;
+  }
+
+  .footer-socials a {
+    font-size: 20px;
+    margin: 0 8px;
+  }
+}

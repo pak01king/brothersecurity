@@ -1,0 +1,76 @@
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Oferte | Brother Security{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="{% static 'core/css/offer.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO OFFER -->
+<section class="offer-hero">
+    <div class="offer-hero-content">
+        <h1>Oferte Brother Security</h1>
+        <p>Soluții de securitate complete la prețuri corecte</p>
+    </div>
+</section>
+
+<!-- OFERTA PRINCIPALA -->
+<section class="offer-main">
+    <div class="container">
+        <div class="offer-card highlight">
+            <h2>Promoție specială camere video</h2>
+            <p class="offer-big">Montezi <strong>4 camere</strong> și primești <strong>a 5-a GRATUIT</strong></p>
+            <p>
+                Oferta este valabilă pentru camerele video <strong>Dahua</strong> și <strong>Imou</strong>,
+                cu instalare profesională inclusă.
+            </p>
+            <ul>
+                <li>✔ Consultanță gratuită</li>
+                <li>✔ Instalare profesională</li>
+                <li>✔ Testare și instruire client</li>
+                <li>✔ Garanție echipamente</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- PACHETE -->
+<section class="offer-packages">
+    <div class="container">
+        <h2>Pachete disponibile</h2>
+
+        <div class="packages-grid">
+            <div class="package">
+                <h3>Pachet Apartament</h3>
+                <p>2–4 camere video</p>
+                <span>Monitorizare 24/7</span>
+            </div>
+
+            <div class="package">
+                <h3>Pachet Casă</h3>
+                <p>4–8 camere video</p>
+                <span>Interior + exterior</span>
+            </div>
+
+            <div class="package">
+                <h3>Pachet Business</h3>
+                <p>6+ camere video</p>
+                <span>Magazine / birouri / depozite</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="offer-cta">
+    <h2>Cere o ofertă personalizată</h2>
+    <p>Analizăm locația și îți oferim cea mai bună soluție de securitate</p>
+    <a href="/contact" class="cta-btn">Contactează-ne</a>
+</section>
+
+{% endblock %}
+```

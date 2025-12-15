@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Despre noi | Brother Security{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="{% static 'core/css/about.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="about-hero">
+    <div class="about-hero-overlay"></div>
+    <div class="about-hero-content">
+        <h1>Brother Security</h1>
+        <p>„Te protejăm ca pe ai noștri.”</p>
+    </div>
+</section>
+
+<!-- CINE SUNTEM -->
+<section class="about-company">
+    <div class="container">
+        <h2>Cine suntem</h2>
+
+        <p>
+            Brother Security este o companie din Chișinău specializată în soluții complete
+            de securitate pentru locuințe, magazine, birouri și spații comerciale
+            pe întreg teritoriul Republicii Moldova.
+        </p>
+
+        <p>
+            Echipa noastră este formată din ingineri și tehnicieni cu peste 10 ani experiență
+            în domeniu, capabili să implementeze sisteme moderne și fiabile, adaptate fiecărei locații.
+        </p>
+
+        <p>
+            Oferim instalare profesională pentru camere video Dahua și Imou, sisteme de alarme Ajax
+            și sisteme de semnalizare la incendiu. Ne diferențiem prin seriozitate,
+            calitate în execuție și consultanță corectă.
+        </p>
+    </div>
+</section>
+
+<!-- DE CE NOI -->
+<section class="about-why">
+    <div class="container">
+        <h2>De ce Brother Security</h2>
+
+        <div class="why-grid">
+            <div class="why-item">✔ Peste 10 ani experiență</div>
+            <div class="why-item">✔ Echipamente certificate Dahua, Imou, Ajax</div>
+            <div class="why-item">✔ Instalare profesională și sigură</div>
+            <div class="why-item">✔ Mentenanță și intervenții rapide</div>
+            <div class="why-item">✔ Acoperire națională</div>
+            <div class="why-item">✔ Siguranța clientului pe primul loc</div>
+        </div>
+    </div>
+</section>
+
+<!-- PROMO -->
+<section class="about-promo">
+    <div class="promo-box">
+        <h2>Promoție specială</h2>
+        <p>
+            La montarea a 4 camere video Dahua sau Imou,
+            a 5-a o primești <strong>GRATUIT</strong>.
+        </p>
+        <a href="/contact" class="promo-btn">Solicită ofertă</a>
+    </div>
+</section>
+
+{% endblock %}
